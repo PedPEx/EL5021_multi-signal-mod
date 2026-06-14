@@ -7,6 +7,8 @@ This modification has been validated on real hardware:
 - **11 µA<sub>pp</sub>**: Heidenhain LS403 glass scale — tested ✔
 - **TTL**: supported per iC-NQI datasheet — untested
 
+A video of the successfully modified EL5021 with a Heidenhain LS403 (11 µA<sub>pp</sub> signals) can be found [on YouTube](https://www.youtube.com/watch?v=7jDW5qufMvM).
+
 The EL5021 uses an **iC-Haus iC-NQI** 13-bit signal conditioning interpolator internally. Beckhoff follows the reference frontend design from the iC-NQI datasheet closely, which makes the modification straightforward: **no I²C EEPROM reprogramming of the iC-NQI is required.**
 
 > **Context:** This modification is part of a CNC retrofit of a Maho MH400E milling machine. Three modified EL5021 terminals are used to read 20 µm / 11 µA<sub>pp</sub> signals from Heidenhain LS403 linear scales, feeding a LinuxCNC/EtherCAT control system based on Beckhoff hardware and the IgH EtherCAT master with linuxcnc-ethercat (lcec).
