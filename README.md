@@ -3,9 +3,9 @@
 The Beckhoff **EL5021** is a 1 V<sub>pp</sub> sine encoder input terminal that — with minor hardware modifications — can also accept **11 µA<sub>pp</sub>** current-loop signals (e.g. Heidenhain LS403 glass scales) and, according to the internal IC datasheet, also **TTL** differential signals.
 
 This modification has been validated on real hardware:
-- **1 V<sub>pp</sub>**: Baumer OG73 S SN1024 (SEW-branded) — tested ✔
-- **11 µA<sub>pp</sub>**: Heidenhain LS403 glass scale — tested ✔
-- **TTL**: supported per iC-NQI datasheet — untested
+- **1 V<sub>pp</sub>**: Baumer OG73 S SN1024 (SEW-branded) - tested ✅
+- **11 µA<sub>pp</sub>**: Heidenhain LS403 glass scale - tested ✅
+- **TTL**: supported per iC-NQI datasheet - untested 🔲
 
 A video of the successfully modified EL5021 with a Heidenhain LS403 (11 µA<sub>pp</sub> signals) can be found [on YouTube](https://www.youtube.com/watch?v=7jDW5qufMvM).
 
@@ -44,10 +44,12 @@ The original EL5021 frontend layout:
 
 ## Required components
 
-- Soldering iron with fine tip (hot air station recommended for 0402/0603 SMD work)
+- Soldering iron with fine tip (hot air station recommended for 0603 SMD work)
 - Tweezers, flux, solder wick
-- **6× resistors** in the 47 kΩ – 50 kΩ range (e.g. 49.9 kΩ 1%), 0402 package, all 6 need to be identical
+- **6× resistors** in the 47 kΩ – 50 kΩ range (e.g. 49.9 kΩ 1%), 0603 package, all 6 need to be identical
 - *(The 120 Ω resistors are removed and not replaced)*
+
+I used a [JBC DMPSE-2QC](https://www.jbctools.com/dmpse-complete-rework-station-product-1643.html) reworkstaion for my modifications.
 
 > **Note:** If you still want to use 1 V<sub>pp</sub> encoders after the modification, the 120 Ω termination must be provided externally at the connector.
 
@@ -174,10 +176,10 @@ Replace all six 4.7 kΩ resistors with resistors in the 47 kΩ to 50 kΩ range. 
 
 Reassembly is the reverse of disassembly:
 
-Seat the PCB into the left housing part.
-Reinsert the LED light pipes.
-Press both halves of the front-facing terminal together by hand.
-Place the second housing part on top and press the two halves together until all clips engage.
+1. Seat the PCB into the left housing part.
+2. Reinsert the LED light pipes.
+3. Press both halves of the front-facing terminal together by hand.
+4. Place the second housing part on top and press the two halves together until all clips engage.
 
 Step four is much easier said than done. I recommend using a combination wrench/plier tool (such as this one). With this, the terminal can be closed and pressed together firmly without leaving any mechanical marks on the housing. A fully closed Beckhoff terminal is necessary due to the tight mechanical tolerances required for proper DIN rail installation.
 Verify that all clips are fully seated and the front connector block moves smoothly.
